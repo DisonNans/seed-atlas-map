@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Интерактивная дневная карта Верхнего мира Minecraft.">
+  <meta property="og:title" content="Карта Верхнего мира">
+  <meta property="og:description" content="Дневная карта Minecraft с приближением до отдельных блоков.">
+  <meta property="og:image" content="https://disonnans.github.io/seed-atlas-map/preview.jpg">
+  <title>Карта Верхнего мира</title>
+  <link rel="stylesheet" href="map.css">
+  <script src="map.js" type="module"></script>
+</head>
+<body>
+  <main id="map">
+    <canvas id="view" tabindex="0" aria-label="Карта Верхнего мира. Стрелки перемещают карту, плюс и минус меняют масштаб."></canvas>
+    <header class="panel title">
+      <h1>Верхний мир</h1>
+      <p>Дневная карта</p>
+    </header>
+    <nav class="panel tools" aria-label="Управление картой">
+      <button id="plus" aria-label="Приблизить" title="Приблизить">+</button>
+      <button id="minus" aria-label="Отдалить" title="Отдалить">−</button>
+      <button id="fit" aria-label="Показать всю область" title="Показать всю область">⌂</button>
+    </nav>
+    <div class="panel coords" id="coords" aria-label="Координаты центра"></div>
+    <div id="status" role="status">Загрузка карты…</div>
+  </main>
+</body>
+</html>
